@@ -11,6 +11,7 @@ const blistersEvent = {
         time: 30, // Minutes
       },
       text: 'You stop to treat your blisters. It takes some time, but you feel better.',
+      statusEffect: 'blisters', // Resolve blisters status effect
     },
     {
       id: 'push_through',
@@ -18,6 +19,7 @@ const blistersEvent = {
       consequence: {
         stamina: -15,
         hydration: -5,
+        statusEffect: 'blisters', // Add blisters status effect
       },
       text: 'You decide to ignore the pain and push through. The blisters get worse, and you lose stamina and hydration.',
     },

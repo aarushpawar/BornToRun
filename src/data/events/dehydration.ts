@@ -20,6 +20,7 @@ const dehydrationEvent: Event = {
         stamina: -15,
         hydration: -20,
         time: 0,
+        statusEffect: 'dehydration', // Add dehydration status effect
       },
     },
   ],

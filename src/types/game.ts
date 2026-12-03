@@ -25,6 +25,7 @@ export interface Consequence {
   stamina?: number;
   hydration?: number;
   time?: number;
+  statusEffect?: string; // New property for status effects
 }
 
 export interface Event {

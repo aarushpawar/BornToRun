@@ -19,6 +19,7 @@ const pacingDecision = {
         stamina: -5,
         hydration: -2,
         time: 15, // Minutes
+        statusEffect: 'cramps', // Resolve cramps status effect
       },
       text: 'You slow down your pace to conserve energy.',
     },
@@ -28,6 +29,7 @@ const pacingDecision = {
       consequence: {
         stamina: -20,
         hydration: -10,
+        statusEffect: 'heat_exhaustion', // Add heat exhaustion status effect
       },
       text: 'You push harder to gain ground.',
     },
